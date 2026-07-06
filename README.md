@@ -58,7 +58,7 @@ Repository: https://github.com/KiBeomLee16/bankApp_backEnd
 
 ## Work Experience
 
-### JA System
+### Gravity System
 Smart Factory / Conveyor Control System 개발
 
 - C#/.NET 기반 PLC 통신 시뮬레이터 및 Client UI 개발
